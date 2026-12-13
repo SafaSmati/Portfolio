@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESEN BI Connect - Portfolios</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav id="navbar">
+        <div class="logo-container">
+            <img src="images/logoesen.png" alt="Logo ESEN" class="logo-img">
+            <span class="logo-text">ESEN BI Connect</span>
+        </div>
+        
+        <ul class="nav-links">
+            <li><a href="#hero">Accueil</a></li>
+            <li><a href="#students">Étudiants</a></li>
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-add">+ Ajouter Portfolio</a>
+       
+        <div class="burger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header id="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Découvrez les talents ESEN BI</h1>
+                <p>Plateforme regroupant tous les portfolios des étudiants en Business Intelligence.</p>
+                <a href="#students" class="btn">Voir les étudiants</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ÉTUDIANTS -->
+    <section id="students" class="section">
+        <h2>Nos étudiants</h2>
+        
+        <!-- Liste des étudiants -->
+        <div class="students-grid" id="studentList">
+            <div class="student-card" data-skills="Power BI, SQL" data-level="Intermédiaire">
+                <img src="images/safa.jpeg" alt="Safa Smati" class="avatar">
+                <h3>Safa Smati</h3>
+                <p>Business Intelligence</p>
+                <div class="student-badges">
+                    <span>Power BI</span>
+                    <span>SQL</span>
+                </div>
+                <p class="level">Niveau : Intermédiaire</p>
+                <a href="safa.html" class="btn btn-profile">Voir Profil</a>
+            </div>
+            
+            <div class="student-card" data-skills="Python, Tableau" data-level="Avancé">
+                <img src="images/hiba.jpg" alt="Hiba Suissi" class="avatar">
+                <h3>Hiba Suissi</h3>
+                <p>Business Intelligence</p>
+                <div class="student-badges">
+                    <span>Python</span>
+                    <span>Tableau</span>
+                </div>
+                <p class="level">Niveau : Avancé</p>
+                <a href="hiba.html" class="btn btn-profile">Voir Profil</a>
+            </div>
+            
+            <div class="student-card" data-skills="SQL, Power BI" data-level="Débutant">
+                <img src="images/mariem.PNG" alt="Mariem Merhag" class="avatar">
+                <h3>Mariem Merhag</h3>
+                <p>Business Intelligence</p>
+                <div class="student-badges">
+                    <span>SQL</span>
+                    <span>Power BI</span>
+                </div>
+                <p class="level">Niveau : Débutant</p>
+                <a href="mariem.html" class="btn btn-profile">Voir Profil</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- À PROPOS -->
+    <section id="about" class="section about-section">
+        <h2>À propos du projet</h2>
+        <p>ESEN BI Connect est une plateforme développée par trois étudiants pour mettre en valeur les compétences et portfolios des étudiants en Business Intelligence. Tous les portfolios suivent le même modèle CSS pour uniformité et clarté. L'expérience a été pensée pour être simple, intuitive et moderne.</p>
+        <p class="add-portfolio-note">
+            <strong>Note :</strong> Cette plateforme est statique. Pour ajouter votre portfolio, cliquez sur le bouton "Ajouter Portfolio" en haut à droite.
+        </p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+        <h2>Contact</h2>
+        <p class="contact-description">Pour ajouter votre portfolio ou pour toute question, contactez-nous directement par email :</p>
+        
+        <div class="contact-options">
+            <div class="contact-card">
+                <div class="contact-icon">📧</div>
+                <h3>Email général</h3>
+                <p>Pour toute question ou information :</p>
+                <a href="mailto:contact@esenbiconnect.com" class="btn btn-contact-option">
+                    contact@esenbiconnect.com
+                </a>
+            </div>
+            
+            <div class="contact-card">
+                <div class="contact-icon">➕</div>
+                <h3>Ajouter un portfolio</h3>
+                <p>Formulaire pré-rempli pour demander l'ajout :</p>
+                <a href="contact.html" class="btn btn-contact-option"> Formulaire d'ajout</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 ESEN BI Connect | Tous droits réservés</p>
+        <p>Site réalisé par :</p> 
+           <p>Hiba Suissi - BI</p>
+           <p>Safa Smati - BI</p>
+           <p>Mariem Merhag - BI</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

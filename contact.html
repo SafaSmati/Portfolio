@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESEN BI Connect - Portfolios</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav id="navbar">
+        <div class="logo-container">
+            <img src="images/logoesen.png" alt="Logo ESEN" class="logo-img">
+            <span class="logo-text">ESEN BI Connect</span>
+        </div>
+        
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="index.html#students">Étudiants</a></li>
+            <li><a href="index.html#about">À propos</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- FORMULAIRE DE CONTACT SIMPLIFIÉ -->
+    <section class="simple-contact-form-section">
+        <div class="simple-contact-form">
+            <h3>Envoyer un message rapide</h3>
+            <form onsubmit="sendEmail(event)">
+                <div class="form-group">
+                    <label for="name">Nom complet *</label>
+                    <input type="text" id="name" required placeholder="Votre nom et prénom">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" required placeholder="votre@email.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="subject">Sujet *</label>
+                    <select id="subject" required>
+                        <option value="">Sélectionnez un sujet</option>
+                        <option value="portfolio">Ajout de portfolio</option>
+                        <option value="question">Question générale</option>
+                        <option value="autre">Autre</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" rows="4" required placeholder="Votre message..."></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn-submit">📤 Envoyer via Gmail</button>
+                <p class="form-note">
+                    <small>* Vous serez redirigé vers Gmail avec votre message pré-rempli</small>
+                </p>
+            </form>
+        </div>
+    </section>
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 ESEN BI Connect | Tous droits réservés</p>
+        <p>Site réalisé par :</p> 
+           <p>Hiba Suissi - BI</p>
+           <p>Safa Smati - BI</p>
+           <p>Mariem Merhag - BI</p>
+    </footer>
+</body>
+<script src="js/main.js"></script>
+
+</html>
